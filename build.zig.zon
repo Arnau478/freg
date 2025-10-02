@@ -1,0 +1,7 @@
+.{
+    .name = .freg,
+    .version = "0.0.0",
+    .fingerprint = 0xa320a0e46d1e930f,
+    .minimum_zig_version = "0.15.1",
+    .paths = .{""},
+}
